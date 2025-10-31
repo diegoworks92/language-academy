@@ -28,7 +28,6 @@ body {
 .title {
   color: rgb(233, 79, 162);
   overflow-y: hidden;
-  /*   font-size: clamp(2.5rem, 6vw, 5rem); */
 }
 
 .title2 {
@@ -40,8 +39,6 @@ body {
   font-size: clamp(2.5rem, 6vw, 5rem);
 }
 
-/* .intro {
-} */
 .inscribirme {
   background-color: rgb(233, 79, 162);
   color: white;
@@ -70,7 +67,11 @@ body {
   height: 40px;
   font-size: 20px;
   margin-right: 6px;
-  padding-left: 6px;
+  padding-left: 2px;
+}
+
+.play-icon {
+  padding-left: 4px;
 }
 
 /* IDIOMAS */
@@ -149,9 +150,10 @@ body {
 
 @media (max-width: 1399px) {
   .title {
-    margin-bottom: -70px;
+    margin-bottom: 0;
   }
 
   .title2 {
+    margin-top: -10px;
   }
 }
