@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style/style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div
+      class="container position-relative text-white min-vh-100 p-0 d-flex flex-column justify-content-end justify-content-lg-center"
+    >
+      <!-- Video como fondo, pausado al inicio -->
+      <video
+        id="introVideo"
+        class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover video-fade"
+        muted
+        playsinline
+      >
+        <source src="./video/intro.mp4" type="video/mp4" />
+        Tu navegador no soporta el video.
+      </video>
+
+      <!-- Contenido encima del video -->
+
+      <div
+        class="row justify-content-center text-center text-md-start w-100 position-relative"
+      >
+        <!-- Columna izquierda -->
+        <div class="col-lg-6 p-6 p-md-5">
+          <div class="d-xxl-flex align-items-center">
+            <h1 class="display-4 fw-bold title">NenMind</h1>
+            <h1 class="display-4 fw-bold title title2">Academy</h1>
+          </div>
+          <p class="lead intro">
+            Aprende diferentes idiomas desde cero con nuestros cursos
+            interactivos y prácticos.
+          </p>
+          <a href="#formulario" class="btn btn-lg mb-3 inscribirme"
+            >Inscribirme ahora</a
+          >
+          <p class="text-warning fs-5">
+            ¡Descuento del 30% por tiempo limitado!
+          </p>
+        </div>
+
+        <!-- Columna derecha -->
+        <div
+          class="col-lg-6 d-flex justify-content-center align-items-center mb-3 mb-lg-0"
+        >
+          <button
+            id="playButton"
+            class="btn btn-lg rounded-5 d-flex justify-content-center align-items-center border border-white"
+          >
+            <span class="playb">▶</span>
+            <span id="playText">Dale al play!</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- IDIOMAS -->
+    <div class="idiomas container mt-5 text-center">
+      <div class="row justify-content-center g-3">
+        <!-- BOTONES -->
+        <div class="col-6 col-sm-4 col-md-2 pt-2">
+          <button class="btn-lang w-100">
+            <h2 class="fw-bold mb-0">EN</h2>
+            <p class="mb-0">ENGLISH</p>
+          </button>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-2 pt-2">
+          <button class="btn-lang w-100">
+            <h2 class="fw-bold mb-0">ES</h2>
+            <p class="mb-0">ESPAÑOL</p>
+          </button>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-2 pt-2">
+          <button class="btn-lang w-100">
+            <h2 class="fw-bold mb-0">FR</h2>
+            <p class="mb-0">FRANÇAIS</p>
+          </button>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-2 pt-2">
+          <button class="btn-lang w-100">
+            <h2 class="fw-bold mb-0">DE</h2>
+            <p class="mb-0">DEUTSCH</p>
+          </button>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-2 pt-2">
+          <button class="btn-lang w-100">
+            <h2 class="fw-bold mb-0">IT</h2>
+            <p class="mb-0">ITALIANO</p>
+          </button>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-2 pt-2">
+          <button class="btn-lang w-100">
+            <h2 class="fw-bold mb-0">JP</h2>
+            <p class="mb-0">日本語</p>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TESTIMONIOS -->
+
+    <!--  <div class="container text-center"> -->
+    <div class="container-fluid text-center px-0 mt-5 px-5 px-xl-0">
+      <h2 class="testimonio">TESTIMONIOS</h2>
+      <div class="row">
+        <!-- espacio izquierdo -->
+        <div class="col-xl-2"></div>
+
+        <!-- testimonio 1 -->
+        <div
+          class="card col-xl-3 text-white p-4 rounded-5 d-flex flex-column justify-content-center mb-4 testimonioCard"
+        >
+          <p class="mb-4 text-start">
+            “Me encantó lo práctico que es el curso. En poco tiempo aprendí
+            muchísimo, y las lecciones están muy bien explicadas. Además, los
+            ejercicios interactivos hacen que realmente pongas en práctica lo
+            aprendido. ¡Totalmente recomendable!”
+          </p>
+
+          <div class="d-flex align-items-center">
+            <img
+              src="./img/testimonio1.jpg"
+              alt="testimonio 2"
+              style="
+                width: 50px;
+                height: 50px;
+                border-radius: 50%;
+                object-fit: cover;
+              "
+            />
+            <div class="ms-3">
+              <h5 class="mb-0 text-start">Jane Doe</h5>
+              <p class="mb-0 text-start">Frontend Developer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- espacio central -->
+        <div class="col-xl-2"></div>
+
+        <!-- testimonio 2 -->
+        <div
+          class="card col-xl-3 text-white p-4 rounded-5 d-flex flex-column justify-content-center mb-4 testimonioCard"
+        >
+          <p class="mb-4 text-start">
+            “Lo que más valoro del curso es la claridad de las clases y la
+            cantidad de recursos que ofrecen. Se nota que está diseñado por
+            personas con experiencia real en la enseñanza de idiomas. Me ayudó a
+            ganar confianza para hablar desde el primer día.”
+          </p>
+
+          <div class="d-flex align-items-center">
+            <img
+              src="./img/testimonio2.jpg"
+              alt="testimonio 2"
+              style="
+                width: 50px;
+                height: 50px;
+                border-radius: 50%;
+                object-fit: cover;
+              "
+            />
+            <div class="ms-3">
+              <h5 class="mb-0 text-start">Matthew Smith</h5>
+              <p class="mb-0 text-start">Creative Webflow Developer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- espacio derecho -->
+        <div class="col-xl-2"></div>
+      </div>
+    </div>
+
+    <script>
+      const playButton = document.getElementById("playButton");
+      const playText = document.getElementById("playText");
+      const video = document.getElementById("introVideo");
+
+      playButton.addEventListener("click", () => {
+        if (video.paused) {
+          video.play();
+          playText.textContent = "Pausar video";
+        } else {
+          video.pause();
+          playText.textContent = "Dale al play!";
+        }
+      });
+
+      // cuando el video termina
+      video.addEventListener("ended", () => {
+        playText.textContent = "Dale al play!";
+      });
+    </script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

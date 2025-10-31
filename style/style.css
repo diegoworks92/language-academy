@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  overflow-x: hidden;
+}
+body {
+  background-color: rgb(42, 36, 39);
+}
+
+.video-fade {
+  -webkit-mask-image: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(0, 0, 0, 1) 1%
+    ),
+    linear-gradient(to left, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 1%),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 0%),
+    linear-gradient(to top, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 0%);
+  -webkit-mask-composite: intersect;
+  mask-composite: intersect;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+}
+
+.title {
+  color: rgb(233, 79, 162);
+  overflow-y: hidden;
+  /*   font-size: clamp(2.5rem, 6vw, 5rem); */
+}
+
+.title2 {
+  font-family: "Dancing Script", cursive;
+  margin-left: 10px;
+  font-size: 80px;
+  padding-bottom: 20px;
+  text-shadow: 0 0 0.1em rgb(233, 79, 162);
+  font-size: clamp(2.5rem, 6vw, 5rem);
+}
+
+/* .intro {
+} */
+.inscribirme {
+  background-color: rgb(233, 79, 162);
+  color: white;
+}
+
+.inscribirme:hover {
+  background-color: rgb(255, 80, 173);
+}
+
+#playButton {
+  background-color: rgba(59, 59, 59, 0.712);
+  color: rgb(226, 226, 226);
+}
+#playButton:hover {
+  background-color: rgba(43, 42, 42, 0.712);
+  color: white;
+}
+
+.playb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(233, 79, 162);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  margin-right: 6px;
+  padding-left: 6px;
+}
+
+/* IDIOMAS */
+
+.idiomas {
+}
+
+.btn-langa {
+  background-color: #ffffff10;
+  color: white;
+  border: 1px solid rgb(152, 145, 149);
+  border-radius: 1rem;
+  padding: 1.5rem 1rem;
+  /*   width: 100%; */
+  aspect-ratio: 1/1;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(4px);
+}
+
+.btn-lang {
+  background-color: rgb(48, 43, 46);
+  color: white;
+  border: 1px solid rgb(152, 145, 149);
+  border-radius: 1rem;
+  padding: 1rem 0.5rem; /*  menos padding para hacerlos más compactos */
+  min-width: 100%; /* ocupa todo el ancho disponible de su columna */
+  min-height: 100px; /* altura controlada */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(4px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-lang:hover {
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.3);
+  transform: translateY(-5px);
+  background-color: rgba(255, 255, 255, 0.15);
+  color: rgb(233, 79, 162);
+  border: 1px solid rgb(233, 79, 162);
+}
+
+.btn-lang:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.5); /* anillo tipo Bootstrap focus */
+}
+
+/* TESTIMONIO */
+.testimonio {
+  color: rgb(152, 145, 149);
+}
+
+.testimonioCard {
+  background-color: rgb(48, 43, 46);
+}
+
+.intro {
+  font-size: 1.25rem;
+}
+
+@media (max-width: 576px) {
+  .intro {
+    font-size: 0.9rem;
+  }
+  .title {
+    font-size: 3rem;
+  }
+
+  .title2 {
+    font-size: 4rem;
+  }
+}
+
+@media (max-width: 1399px) {
+  .title {
+    margin-bottom: -70px;
+  }
+
+  .title2 {
+  }
+}
